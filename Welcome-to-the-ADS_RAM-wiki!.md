@@ -1,4 +1,3 @@
-Welcome to the ADS_RAM wiki!
 
 Repo processes and protocols
 
