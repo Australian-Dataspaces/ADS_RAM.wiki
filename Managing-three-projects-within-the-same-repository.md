@@ -1,0 +1,1 @@
+A detailed guide on how to manage branches, commits, changes, updates, pull requests, and other processes when multiple projects share the same repository.
