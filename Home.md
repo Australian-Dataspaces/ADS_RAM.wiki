@@ -2,6 +2,8 @@ Welcome to the ADS_RAM wiki!
 
 Repo processes and protocols
 
+Below is a detailed guide on how to manage branches, commits, changes, updates, pull requests, and other processes when multiple projects share the same repository.
+
 ## Repository Structure
 ### Branches
 1. Main
