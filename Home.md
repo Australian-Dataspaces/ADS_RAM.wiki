@@ -21,16 +21,16 @@ Repo protocols
 
 ##  Commit Guidelines
 
-Use meaningful commit messages following this format:
+For commit messages, follow this format:
 
 `[type] Short description (Issue # if applicable)`
 
 ### Types:
-* feat: New feature
-* fix: Bug fix
-* docs: Documentation update
-* refactor: Code restructuring
-* test: Adding/modifying tests
-* chore: Maintenance tasks
+* `feat`: New feature
+* `fix`: Bug fix
+* `docs`: Documentation update
+* `refactor`: Code restructuring
+* `test`: Adding/modifying tests
+* `chore`: Maintenance tasks
 
 `git commit -m "feat: Add authentication module (#42)"`
