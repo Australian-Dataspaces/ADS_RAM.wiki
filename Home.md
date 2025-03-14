@@ -32,7 +32,7 @@ For commit messages, follow this format:
 * `test`: Adding/modifying tests
 * `chore`: Maintenance tasks
 
-`git commit -m "feat: Add authentication module (#42)"`
+`git commit -m "feat: add user registration functionality (#42)"`
 
 
 ## 4. Pull Requests
