@@ -8,3 +8,11 @@ A detailed guide on how to manage branches, commits, changes, updates, pull requ
 1. Project Isolation
 1. Versioning and Tagging
 1. Issue Tracking
+
+
+## Branch Structure
+
+**Main branch**: Keep `main` (or master) as your stable production code
+**Development branch**: Use `develop` as the integration branch for all projects
+**Project branches**: Create a branch for each project (e.g., `project-A, project-B, project-C`)
+**Feature branches**: Branch off from project branches for specific features (e.g., `project-A/feature-1`)
