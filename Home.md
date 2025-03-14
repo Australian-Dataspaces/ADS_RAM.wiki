@@ -25,7 +25,7 @@ Use meaningful commit messages following this format:
 
 `[type] Short description (Issue # if applicable)`
 
-* [type] Short description (Issue # if applicable)Types:
+### Types:
 * feat: New feature
 * fix: Bug fix
 * docs: Documentation update
