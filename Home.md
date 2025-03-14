@@ -2,8 +2,6 @@ Welcome to the ADS_RAM wiki!
 
 Repo protocols
 
-## ADS_RAM
-
 ## Repository Structure
 ### Branches
 1. Main
