@@ -35,3 +35,16 @@ For commit messages, follow this format:
 * `chore`: Maintenance tasks
 
 `git commit -m "feat: Add authentication module (#42)"`
+
+
+## 4. Pull Requests
+* Every change must go through a PR.
+* Add reviewers for code review.
+* Merge only after approval.
+
+##  Updates and syncing
+Always pull latest changes before working:
+`git pull origin dev`
+If your branch is outdated, rebase:
+`git rebase dev`
+
