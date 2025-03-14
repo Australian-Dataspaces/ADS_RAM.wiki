@@ -56,3 +56,8 @@ If your branch is outdated, rebase:
 Push commits regularly to remote branch:
 
 `git push origin <branch-name>`
+
+
+## Reverting to a previous version
+In the commit log, click on the "<>" button next to any commit to view the repository at that point.
+![image](https://github.com/user-attachments/assets/0ec92335-174e-4de6-ad08-12880f85467c)
