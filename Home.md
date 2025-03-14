@@ -1,6 +1,6 @@
 Welcome to the ADS_RAM wiki!
 
-Repo protocols
+Repo processes and protocols
 
 ## Repository Structure
 ### Branches
