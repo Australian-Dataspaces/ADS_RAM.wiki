@@ -48,6 +48,13 @@ For commit messages, follow this format:
 Always pull latest changes before working:
 
 `git pull origin dev`
+
 If your branch is outdated, rebase:
+
 `git rebase dev`
 
+## 6. Pushing Changes
+
+Push commits regularly to remote branch:
+
+`git push origin <branch-name>`
