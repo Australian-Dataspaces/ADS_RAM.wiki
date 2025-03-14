@@ -19,7 +19,7 @@ Repo protocols
 1. Project branches
    1. Create from main, commit developments, merge releases back into main.
 
-#Commit Guidelines
+# Commit Guidelines
 
 Use meaningful commit messages following this format:
 `[type] Short description (Issue # if applicable)`
