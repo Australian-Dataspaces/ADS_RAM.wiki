@@ -46,6 +46,7 @@ For commit messages, follow this format:
 ##  Updates and syncing
 
 Always pull latest changes before working:
+
 `git pull origin dev`
 If your branch is outdated, rebase:
 `git rebase dev`
