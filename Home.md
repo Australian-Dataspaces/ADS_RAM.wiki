@@ -73,3 +73,8 @@ Use GitHub Issues to track bugs, features, and tasks.
 * Description: Include a clear description of the issue
 * Labels: Use labels like bug, enhancement, documentation, etc.
 * Assignees: Assign to relevant team members.
+
+Example Issue Titles:
+* ``[Project A] Add user registration feature``
+* ``[Project B] Fix infinite loading issue``
+* ``[Project C] Update documentation for API endpoints``
