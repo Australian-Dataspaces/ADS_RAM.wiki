@@ -43,7 +43,7 @@ For commit messages, follow this format:
 
 ## 4. Pull Requests
 
-* Every change must go through a PR.
+* Before pushing new work, always pull the latest changes. For instance, `git pull origin dev-project-B`
 * Add reviewers for code review.
 * Merge only after approval.
 
