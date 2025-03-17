@@ -64,10 +64,9 @@ In the commit log, click on the "<>" button next to any commit to view the repos
 ![image](https://github.com/user-attachments/assets/0ec92335-174e-4de6-ad08-12880f85467c)
 
 
-7. Issue Tracking
-Use GitHub Issues to track bugs, features, and tasks.
 
-## Issue Template:
+## Issue tracking template:
+Use GitHub Issues to track bugs, features, and tasks.
 * Title: Clear title of the issue.
 * Description: Include a clear description of the issue
 * Labels: Use labels like bug, enhancement, documentation, etc.
