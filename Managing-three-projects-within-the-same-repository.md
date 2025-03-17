@@ -16,3 +16,4 @@ A detailed guide on how to manage branches, commits, changes, updates, pull requ
 * **Development branch**: Use `develop` as the integration branch for all projects
 * **Project branches**: Create a branch for each project (e.g., `project-A, project-B, project-C`)
 * **Feature branches**: Branch off from project branches for specific features (e.g., `project-A/feature-1`)
+* **IDS_upstream**:IDS RAM clone - no commits, fetch upstream updates, merge into main.
