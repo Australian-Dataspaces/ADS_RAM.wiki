@@ -24,6 +24,8 @@ A detailed guide on how to manage branches, commits, changes, updates, pull requ
 
 **Contributors:** Commit to their own dev or feature branches
 
+Always Pull -> Commit -> Push -> Pull request -> Repeat
+
 ##  Commit Guidelines
 
 For commit messages, follow this format:
@@ -49,17 +51,13 @@ For commit messages, follow this format:
 
 ##  Updates and syncing
 
-Always pull latest changes before working:
-
-`git pull origin dev`
-
 If your branch is outdated, rebase:
 
 `git rebase dev`
 
 ## 6. Pushing Changes
 
-Push commits regularly to remote branch:
+Push commits regularly to the remote branch:
 
 `git push origin <branch-name>`
 
