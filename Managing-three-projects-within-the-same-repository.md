@@ -34,3 +34,47 @@ For commit messages, follow this format:
 * `chore`: Maintenance tasks
 
 `git commit -m "feat: add user registration functionality (#42)"`
+
+
+## 4. Pull Requests
+
+* Every change must go through a PR.
+* Add reviewers for code review.
+* Merge only after approval.
+
+##  Updates and syncing
+
+Always pull latest changes before working:
+
+`git pull origin dev`
+
+If your branch is outdated, rebase:
+
+`git rebase dev`
+
+## 6. Pushing Changes
+
+Push commits regularly to remote branch:
+
+`git push origin <branch-name>`
+
+
+## Reverting to a previous version
+In the commit log, click on the "<>" button next to any commit to view the repository at that point.
+![image](https://github.com/user-attachments/assets/0ec92335-174e-4de6-ad08-12880f85467c)
+
+
+7. Issue Tracking
+Use GitHub Issues to track bugs, features, and tasks.
+
+## Issue Template:
+* Title: Clear title of the issue.
+* Description: Include a clear description of the issue
+* Labels: Use labels like bug, enhancement, documentation, etc.
+* Assignees: Assign to relevant team members.
+
+Example Issue Titles:
+* ``[Project A] Add user registration feature``
+* ``[Project B] Fix infinite loading issue``
+* ``[Project C] Update documentation for API endpoints``
+
