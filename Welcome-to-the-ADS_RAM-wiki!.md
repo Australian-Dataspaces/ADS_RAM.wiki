@@ -70,10 +70,8 @@ In the commit log, click on the "<>" button next to any commit to view the repos
 
 ## Issue tracking template:
 Use GitHub Issues to track bugs, features, and tasks.
-* Title: Clear title of the issue.
-* Description: Include a clear description of the issue
-* Labels: Use labels like bug, enhancement, documentation, etc.
-* Assignees: Assign to relevant team members.
+* **Labels:** Use labels like as given in the image below
+![image](https://github.com/user-attachments/assets/e37bd905-45e8-4600-a5f8-b0408bff0cc8)
 
 Example Issue Titles:
 * ``[Project A] Add user registration feature``
