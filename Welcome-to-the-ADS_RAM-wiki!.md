@@ -20,9 +20,9 @@ A detailed guide on how to manage branches, commits, changes, updates, pull requ
 * **Feature branches**: Branch off from project branches for specific features (e.g., `project-A/feature-1`)
 * **IDS_upstream**: IDS RAM clone - no commits, fetch upstream updates, merge into main.
 
-**RULE:** Never commit directly to `main.`  // 🟢 _**"Reviewer Note: This section could use more examples."**_
+**RULE:** Never commit directly to `main.`  // 🟢 _**[Reviewer Name]: "This section could use more examples."**_
 
-**Contributors:** Commit to their own dev or feature branches
+**Contributors:** Commit to their own dev or feature branches. 
 
 Always Pull -> Commit -> Push -> Pull request -> Repeat
 
